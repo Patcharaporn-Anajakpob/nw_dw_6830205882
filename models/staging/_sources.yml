@@ -6,4 +6,10 @@ sources:
     schema: raw
     tables:
     - name: suppliers
+    - name: customer
+    - name: shippers
+    - name: employees
+    - name: order_details
+    - name: products
+    - name: orders
       description: ผู้จำหน่ายสินค้า
