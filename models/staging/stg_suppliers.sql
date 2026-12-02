@@ -1,6 +1,6 @@
 select
-    id as suppliers_id,
-    company as suppliers_cqmpany,
+    id as supplier_id,
+    company as supplier_company,
     city,
     state_province,
     country_region

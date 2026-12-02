@@ -1,11 +1,12 @@
 select
-    id as employee_id,
+    row_number() over (order by employee_id) as employee_key,
+    employee_id,
     company,
     last_name,
     first_name,
     email_address,
     job_title,
-    business_phone
+    business_phone,
     home_phone,
     mobile_phone,
     fax_number,
@@ -16,5 +17,6 @@ select
     country_region,
     web_page,
     notes,
-    attachments
-from {{ source('raw', 'employees') }}
+    attachments,
+    current_timestamp as insertion_timestamp
+from {{ ref('stg_employee') }}

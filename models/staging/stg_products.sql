@@ -1,4 +1,4 @@
-sel
+select
     split_part(supplier_ids, ';', 1)::integer as supplier_id,
     id as product_id,
     product_code,
