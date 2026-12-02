@@ -6,7 +6,7 @@ select
     product_id,
     quantity,
     unit_price,
-    discount::decimal(10,2) as discount,
+    cast()
     status_id,
     date_allocated::date as date_allocated,
     purchase_order_id::bigint as purchase_order_id,

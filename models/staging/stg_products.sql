@@ -1,5 +1,5 @@
 sel
-    split_part(supplier_ids, ';', 1)::integer as supplier_id,
+    cast(split_part(supplier_ids, ';', 1) as integer) as supplier_id,
     id as product_id,
     product_code,
     product_name,
@@ -9,8 +9,8 @@ sel
     reorder_level,
     target_level,
     quantity_per_unit,
-    discontinued::boolean as discontinued,
+    cast(discontinued as boolean)as discontinued,
     minimum_reorder_quantity,
-    category,
+    replace(category, '`dl_northwind`,`products`','Diryproducts') as category
     attachments
 from {{ source('raw', 'products') }}

@@ -5,9 +5,9 @@ select
     product_id,
     quantity,
     unit_price,
-    discount::decimal(10,2) as discount,
+    cast(discount as decimal(10,2)) as discount,
     status_id,
-    date_allocated::date as date_allocated,
+    castd(date_allocated as date) as date_allocated,
     purchase_order_id,
     inventory_id
 from {{ source('raw', 'order_details') }}

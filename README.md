@@ -8,7 +8,8 @@
 ``` python
 python -m venv .venv #ถ้ามีแล้วไม่ต้องรัน
 source .venv/bin/activate
-python install -r requirements.txt
+python install -r requirements.txt 
+    #python -m pip install duckdb
 python scripts/data_extract.py
 
 print('Hello World')
