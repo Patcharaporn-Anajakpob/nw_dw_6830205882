@@ -7,7 +7,8 @@
 ``` python
 python -m venv .venv #ถ้ามีแล้วไม่ต้องรัน
 source .venv/bin/activate
-python install -r requirements.txt #python -m pip install duckdb
+python install -r requirements.txt #python -m pip install duckdb dbt-duckdb ,streamlit
+pip install xxx
 python scripts/data_extract.py
 
 print('Hello World')
